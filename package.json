@@ -1,0 +1,17 @@
+{
+  "name": "portfolio-minifier",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Node.js build tool for minifying and fingerprinting a portfolio website",
+  "scripts": {
+    "build": "node build.js",
+    "watch": "node build.js --watch"
+  },
+  "dependencies": {
+    "clean-css": "^5.3.3",
+    "chokidar": "^4.0.3",
+    "esbuild": "^0.24.2",
+    "html-minifier-terser": "^7.2.0"
+  }
+}
